@@ -1,0 +1,27 @@
+# Build and cache artifacts
+/build/
+/.cache/
+/CMakeFiles/
+/CMakeCache.txt
+/compile_commands.json
+
+# IDE or editor files
+.vscode/
+.idea/
+
+# Compiled binaries
+*.out
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+
+# Generated or temporary files
+*.log
+*.tmp
+
+# macOS / Linux / Windows system files
+.DS_Store
+Thumbs.db
